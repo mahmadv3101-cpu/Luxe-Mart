@@ -1,0 +1,10 @@
+export { HeroSection } from './hero';
+export { FeaturedCollections } from './featured-collections';
+export { TrendingProducts } from './trending-products';
+export { LuxuryBanner } from './luxury-banner';
+export { FeaturedBrands } from './brands';
+export { TestimonialsSection } from './testimonials';
+export { InstagramGallery } from './instagram-gallery';
+export { BenefitsSection } from './benefits';
+export { NewsletterSection } from './newsletter';
+export { FAQSection } from './faq-section';
